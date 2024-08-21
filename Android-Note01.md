@@ -49,8 +49,6 @@ ex)  android:background="#ff0000"
 
 
 
-
-
 ***
 ### TIP
 * 눈 건강을 위해 쉴 때는 먼 산 보기
