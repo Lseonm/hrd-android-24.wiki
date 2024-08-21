@@ -1,7 +1,17 @@
-# 안드로이드 프로그래밍 Day1
-## Android - java
+# Android - java Day1 
 
 ###  1. Android Studio 설치
+
+
+
+
+
+
+
+
+
+
+
 
 ***
 
