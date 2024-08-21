@@ -28,7 +28,22 @@
 ```
 
 
-* 
+* 컬러 선택
+> #으로 시작 -> 16진수 
+```
+ex)  android:background="#ff0000"
+     android:textColor="#00ff00"
+
+(코드 왼쪽 클릭해서 편리하게 사용 가능)
+```
+
+
+* TextView : 작성한 글자 띄우기
+
+
+
+
+
 
 
 
