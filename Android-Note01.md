@@ -1,5 +1,5 @@
 #  Android - java 
-## Day1 
+## Day1
 
 ###  1. Android Studio 설치
 > 자바 개발 도구 설치 : JDK (JAVA SE)
