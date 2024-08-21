@@ -1,7 +1,12 @@
-# Android-java Day1 
+#  Android - java 
+## Day1 
 
 ###  1. Android Studio 설치
+> 자바 개발 도구 설치 : JDK (JAVA SE)
 
+> 안드로이드 SDK 설치 (JAVA EE)
+
+> 애뮬레이터 설치
 
 
 
@@ -24,4 +29,6 @@
 
 
 ### TIP
+* 눈 건강을 위해 쉴 때는 먼 산 보기
+
 
