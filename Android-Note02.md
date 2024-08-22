@@ -13,7 +13,7 @@
 > match_parent : 부모의 크기에 맞게 사용
 ```
 
-* 뷰 위치 설정
+* 뷰 위치 설정 (ConstraintLayout)
 > app:layout_constraintXXX_toXXX
 ```
 ex)     app:layout_constraintTop_toTopOf="@id/tv1"
@@ -30,6 +30,24 @@ ex) android:id="@+id/main"
 
 * 뷰에 id 붙이기
 > id를 붙일 때는 @+id/ 로 시작함 (새로 id를 생성하겠다는 의미)
+
+
+### 2. 레이아웃
+
+* LinearLayout
+> orientation 속성을 꼭 추가해줘야 함
+```
+vertical : 수직으로 펼쳐짐
+
+horizontal : 수평으로 펼쳐짐
+```
+
+* LinearLayout에서의 뷰 위치 설정
+> android:gravity 사용
+```
+ex)  android:gravity="center"
+```
+
 
 
 
