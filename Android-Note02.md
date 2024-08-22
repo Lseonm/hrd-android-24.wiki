@@ -57,6 +57,34 @@ ex)  android:gravity="center"
 * android:layout_weight
 > 뷰 마다 위치를 할당할 수 있음
 
+* android:scaleType
+> 사진 크기를 풀로 채울 수 있음
+```
+ex) android:scaleType="center"
+```
+
+### 3. MainActivity
+
+* java 코드로 동적 처리를 할 수 있음
+
+> 이벤트 처리
+```
+메시지 전송 또는 화면 전환 등 어떤한 동작을 구현함
+```
+
+* 리스너
+> Listense라는 이름의 인터페이스를 제공
+```
+ex) Button을 생성한 후에 onClickListener를 구현하고 이벤트 처리함
+```
+
+
+
+
+
+
+
+
 
 
 
