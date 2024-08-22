@@ -60,8 +60,14 @@ ex)  android:gravity="center"
 * android:scaleType
 > 사진 크기를 풀로 채울 수 있음
 ```
-ex) android:scaleType="center"
+ex) android:scaleType="center" 등
+
+"fitXY" : 가로, 세로 비율을 1:1 로 맞춤
 ```
+
+
+
+
 
 ### 3. MainActivity
 
@@ -93,4 +99,8 @@ ex) Button을 생성한 후에 onClickListener를 구현하고 이벤트 처리�
 
 ***
 ### TIP
+* 인터페이스, 클래스 차이
 
+* 함수, 메소드 차이
+
+* 선언/정의/호출 개념
