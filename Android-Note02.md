@@ -43,10 +43,16 @@ horizontal : 수평으로 펼쳐짐
 ```
 
 * LinearLayout에서의 뷰 위치 설정
-> android:gravity 사용
 ```
+> android:layout_gravity 사용
+ex) android:layout_gravity="center
+
+> android:gravity 사용
 ex)  android:gravity="center"
 ```
+
+* android:weightSum
+> 부모 뷰에서 전체 위치를 얼마나 할당할 지 정할 수 있음
 
 * android:layout_weight
 > 뷰 마다 위치를 할당할 수 있음
