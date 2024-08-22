@@ -48,7 +48,8 @@ horizontal : 수평으로 펼쳐짐
 ex)  android:gravity="center"
 ```
 
-
+* android:layout_weight
+> 뷰 마다 위치를 할당할 수 있음
 
 
 
