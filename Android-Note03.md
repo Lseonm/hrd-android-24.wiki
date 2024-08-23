@@ -15,7 +15,19 @@ hint 옵션으로 사용자에게 어떤 텍스트를 작성해야 하는지 메
 ex) img1.setOnTouchListener(new View.OnTouchListener() { }
 ```
 
-* 
+### 2. Log
+* 로그는 정적 클래스라 객체 생성 없이도 호출 가능
+> 종류
+```
+Log.e  /  Log.w  /  Log.i  /  Log.d 등
+```
+
+* 디버그
+> 코드 내의 오류를 찾을 때 사용 (shift + F9)
+
+* 로그캣
+
+> 런타임중 실시간 로그를 확인할 수 있음
 
 
 
@@ -34,3 +46,7 @@ ex) img1.setOnTouchListener(new View.OnTouchListener() { }
 ```
 드래그 없이 사용하면 한 줄 코드 밑에 똑같이 복사됨
 ```
+
+* new 키워드 정의
+
+* 자바에서 객체가 아닌 것 종류
