@@ -15,11 +15,18 @@ hint 옵션으로 사용자에게 어떤 텍스트를 작성해야 하는지 메
 ex) img1.setOnTouchListener(new View.OnTouchListener() { }
 ```
 
+
+
+
 ### 2. Log
 * 로그는 정적 클래스라 객체 생성 없이도 호출 가능
 > 종류
 ```
-Log.e  /  Log.w  /  Log.i  /  Log.d 등
+Log.e : Error
+Log.w : Warning (경고)
+Log.i : Infomation
+Log.v : Verbose (상세한 설명)
+Log.d : 디버그
 ```
 
 * 디버그
@@ -30,10 +37,17 @@ Log.e  /  Log.w  /  Log.i  /  Log.d 등
 > 런타임중 실시간 로그를 확인할 수 있음
 
 
+* Activity Life cycle
+```
+Active : 실행
+Pause : 일시정지
+Stop : 정지
+Inactive : 불실행
 
+--> onCreate(), onStart(), onRestart(), onResume(), onPause(), onStop(), onDestroy()
+```
 
-
-
+* 
 
 
 
