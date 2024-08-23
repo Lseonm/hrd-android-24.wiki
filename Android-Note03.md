@@ -48,7 +48,7 @@ Inactive : 불실행
 ```
 
 
-### 4. 이벤트 처리 프로젝트
+### 3. 이벤트 처리 프로젝트
 * EditText로 숫자를 입력받아 그 수를 제곱하여 TextView에 출력
 
 [MainActivity](https://github.com/Lseonm/24_HRD_Android/blob/main/day03/Event%20Project/MainActivity.java)
