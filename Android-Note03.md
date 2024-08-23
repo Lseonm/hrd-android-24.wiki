@@ -29,3 +29,8 @@ ex) img1.setOnTouchListener(new View.OnTouchListener() { }
 
 ***
 ### TIP
+* 코드 복사
+> (드래그 후 ) + Ctrl + d
+```
+드래그 없이 사용하면 한 줄 코드 밑에 똑같이 복사됨
+```
