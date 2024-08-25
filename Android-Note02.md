@@ -1,4 +1,4 @@
-#  Android - java 
+#  Android - JAVA
 ## Day2
 
 ###  1. 안드로이드 기본 2
