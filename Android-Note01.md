@@ -1,4 +1,4 @@
-#  Android - java 
+#  Android - JAVA
 ## Day1
 
 ###  1. Android Studio 설치
