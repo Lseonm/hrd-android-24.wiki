@@ -1,4 +1,4 @@
-#  Android - java 
+#  Android - JAVA
 ## Day3
 
 ###  1. 안드로이드 기능
