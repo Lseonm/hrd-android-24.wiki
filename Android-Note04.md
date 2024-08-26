@@ -21,19 +21,51 @@ IntentFLAG_ACTIVITY_CLEAR_TOP 속성 사용
 
 
 ### 2. 액티비티 전환 시 데이터 전달
-* 메시지 전달 putExtra 함수 사용
+* 메시지 전달 putExtra 함수 사용, 전달 메시지 상수 선언
 > .putExtra("Key", value);
 ```
 ex)  intent.putExtra(TAG_MSG, msg);// 데이터 전달
 ```
+> 상수 선언
+```
+ex) public static final String TAG_MSG = "message";
+```
 
 * 다른 액티비티에서 메시지 수신
-> getIntent() 함수 사용
+> getIntent() 함수, getStringExtra 함수 사용
 ```
 Intent intent = getIntent(); // 전달된 데이터를 수신
        String msg = intent.getStringExtra(MainActivity.TAG_MSG); // 수신한 데이터 읽기
        tv1.setText(msg);
 ```
+
+### 3. Application 클래스
+* android.app.Application Class를 상속받아서 사용함 (getApplicationContext() 함수 사용)
+```
+ex) public class MyApplication  extends Application {
+
+       MyApplication MyApp = (MyApplication).getApplicationContext();
+}
+  
+```
+
+* 오버라이딩 필수
+> 종류
+```
+> onCreate(); (기본적)
+
+> onLowMemory();
+
+> onConfigurationChanged();
+```
+
+* 모든 액티비티들은 Application에 언제든 접근 가능
+> 공통된 데이터들을 여기에 저장 ex) 로그인, DB정보, 네트워크 소켓 등
+
+* 별도의 xml 파일 없는 액티비티 사용
+> Manifest 파일에서 <application 안에 android:name = "클래스명" 으로 직접 넣어줘야 함
+
+
 
 
 
