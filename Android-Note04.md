@@ -69,7 +69,7 @@ ex) public class MyApplication  extends Application {
 > 공통된 데이터들을 여기에 저장 ex) 로그인, DB정보, 네트워크 소켓 등
 
 * 별도의 xml 파일 없는 액티비티 사용
-> Manifest 파일에서 <application 안에 android:name = "클래스명" 으로 직접 넣어줘야 함
+> Manifest 파일에서 <application 안에 android:name = ".클래스명" 으로 직접 넣어줘야 함
 
 [Menifest](https://github.com/Lseonm/24_HRD_Android/blob/main/day04/Application%EC%82%AC%EC%9A%A9%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/AndroidManifest.xml)
 
