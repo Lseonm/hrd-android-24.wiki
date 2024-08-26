@@ -106,3 +106,5 @@ ex) public class MyApplication  extends Application {
 
 4. maifests파일에서 theme에 style name에 텍스트 붙여넣기
 ```
+
+* Getter / Setter 정의 (정의, 왜 사용하는지 등)
