@@ -71,9 +71,17 @@ ex) public class MyApplication  extends Application {
 * 별도의 xml 파일 없는 액티비티 사용
 > Manifest 파일에서 <application 안에 android:name = "클래스명" 으로 직접 넣어줘야 함
 
+[Menifest](https://github.com/Lseonm/24_HRD_Android/blob/main/day04/Application%EC%82%AC%EC%9A%A9%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/AndroidManifest.xml)
+
 
 ### 4. Application 클래스 예제
-* Main에서 EditText로 값을 입력받고 버튼을 누름 -> MyApplication 클래스로 값 전달 -> MyApplication의 값을 받아 Main에 TextView에 출력
+* Main에서 EditText로 값을 입력받고 버튼을 클릭 -> MyApplication 클래스로 값 전달 -> MyApplication에서 값을 받아 Main에 TextView에 출력
+
+[activity_main](https://github.com/Lseonm/24_HRD_Android/blob/main/day04/Application%EC%82%AC%EC%9A%A9%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/activity_main.xml)
+
+[MainActivity](https://github.com/Lseonm/24_HRD_Android/blob/main/day04/Application%EC%82%AC%EC%9A%A9%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/MainActivity.java)
+
+[MyApplication](https://github.com/Lseonm/24_HRD_Android/blob/main/day04/Application%EC%82%AC%EC%9A%A9%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/MyApplication.java)
 
 
 
