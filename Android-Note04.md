@@ -26,4 +26,13 @@ IntentFLAG_ACTIVITY_CLEAR_TOP 속성 사용
 
 ***
 ### TIP
+* 액션바 없애기
+```
+1. values파일 -> themes
 
+2. style name에 .NoActionBar 추가
+
+3. parent에도 .actionBar지우고 .NoActionBar 추가
+
+4. maifests파일에서 theme에 style name에 텍스트 붙여넣기
+```
