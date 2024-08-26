@@ -20,6 +20,8 @@ IntentFLAG_ACTIVITY_CLEAR_TOP 속성 사용
 ```
 
 
+
+
 ### 2. 액티비티 전환 시 데이터 전달
 * 메시지 전달 putExtra 함수 사용, 전달 메시지 상수 선언
 > .putExtra("Key", value);
@@ -39,12 +41,16 @@ Intent intent = getIntent(); // 전달된 데이터를 수신
        tv1.setText(msg);
 ```
 
+
+
+
+
 ### 3. Application 클래스
-* android.app.Application Class를 상속받아서 사용함 (getApplicationContext() 함수 사용)
+* android.app.Application Class를 상속받아서 사용함 (getApplication() 함수 사용)
 ```
 ex) public class MyApplication  extends Application {
 
-       MyApplication MyApp = (MyApplication).getApplicationContext();
+       MyApplication MyApp = (MyApplication) getApplication();
 }
   
 ```
@@ -64,6 +70,12 @@ ex) public class MyApplication  extends Application {
 
 * 별도의 xml 파일 없는 액티비티 사용
 > Manifest 파일에서 <application 안에 android:name = "클래스명" 으로 직접 넣어줘야 함
+
+
+### 4. Application 클래스 예제
+* Main에서 EditText로 값을 입력받고 버튼을 누름 -> MyApplication 클래스로 값 전달 -> MyApplication의 값을 받아 Main에 TextView에 출력
+
+
 
 
 
