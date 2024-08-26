@@ -21,13 +21,19 @@ IntentFLAG_ACTIVITY_CLEAR_TOP 속성 사용
 
 
 ### 2. 액티비티 전환 시 데이터 전달
-* putExtra 함수 사용
+* 메시지 전달 putExtra 함수 사용
 > .putExtra("Key", value);
 ```
 ex)  intent.putExtra(TAG_MSG, msg);// 데이터 전달
 ```
 
-
+* 다른 액티비티에서 메시지 수신
+> getIntent() 함수 사용
+```
+Intent intent = getIntent(); // 전달된 데이터를 수신
+       String msg = intent.getStringExtra(MainActivity.TAG_MSG); // 수신한 데이터 읽기
+       tv1.setText(msg);
+```
 
 
 
