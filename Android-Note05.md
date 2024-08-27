@@ -104,6 +104,14 @@ SmSemaphore semaphore;
 
 
 
+
+
+
+
 ***
 ### TIP
-
+* 액션바 없애기2 (자바 코드 내에서)
+```
+ActionBar actionBar = getSupportActionBar();
+        actionBar.hide();
+```
