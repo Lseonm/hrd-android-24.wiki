@@ -59,7 +59,7 @@ CPU의 클럭 속도 중요
 ex) runOnUiThread(new Runnable() {
                             @Override
                             public void run() {
-                                tv1.setText("count : " + count);
+                            tv1.setText(String.valueOf(count));
                             }
                         });
 ```
@@ -76,8 +76,19 @@ ex) nnew Thread(new Runnable() {
 ```
 
 
+* 쓰레드는 공유 자원에 동시에 접근하면 문제가 발생됨 -> 동기화 기법(뮤텍스, 세마포어)을 통해 해결
+> 동기화 기법 (실행 중간에 접근 불가)
+```
+문제가 발생하는 구간(임계 영역)에 함수를 사용하여
+Key를 가진 부분이 먼저 실행되고 반납하면 다음 쓰레드가 실행됨
+```
+```
+SmSemaphore semaphore;
 
+> 키 획득 : semaphore.acquire();
 
+> 키 반납 : semaphore.release();
+```
 
 
 
