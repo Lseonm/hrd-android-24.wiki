@@ -38,6 +38,7 @@ pbStatus는 수치를 표현하기 위해 새로운 정수 변수로 설정
 [MainActivity](https://github.com/Lseonm/24_HRD_Android/blob/main/day05/Thread%20Ex/MainActivity.java)
 [activity_main.xml](https://github.com/Lseonm/24_HRD_Android/blob/main/day05/Thread%20Ex/activity_main.xml)
 
+
 * 프로세스 : 실행 프로그램의 단위 ex) 엑셀, 유튜브
 
 * 쓰레드 (Thread) : 프로세스 안에서 실행되는 또 다른 하나의 실행 단위
@@ -47,10 +48,44 @@ pbStatus는 수치를 표현하기 위해 새로운 정수 변수로 설정
 
 > 쓰레드는 스택영역만 다른 공간으로 할당 받고 나머지 영역은 공유한다.
 
-``
+```
 멀티 프로세스, 멀티 쓰레드의 처리 속도를 위해
 CPU의 클럭 속도 중요 
 ```
+
+* 쓰레드에서 UI로 결과값을 보여주는 코드
+```
+메인 쓰레드 내에서
+ex) runOnUiThread(new Runnable() {
+                            @Override
+                            public void run() {
+                                tv1.setText("count : " + count);
+                            }
+                        });
+```
+
+* 콜백함수로 쓰레드 변수 선언 없이도 사용 가능함
+```
+ex) nnew Thread(new Runnable() {
+            @Override
+            public void run() {
+   }
+} .start();
+
+시작은 변수명 없이 .start(); 로 실행
+```
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
