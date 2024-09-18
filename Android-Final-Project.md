@@ -3,7 +3,7 @@
 ## 주제
 * **대전대 중고 교재 거래 앱**
 
-[중고 교재 거래 App](https://github.com/Lseonm/24_HRD_Android/tree/Final-Project)
+[중고 교재 거래 App](https://github.com/Lseonm/hrd-android-24/tree/Fianl-Project)
 
 
 ***
