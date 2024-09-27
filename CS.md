@@ -15,6 +15,9 @@
 ```
 > JAVA의 본 뜻 : 커피
 
+> JAVA 나온 이유 : microwave(전자레인지)에 JAVA를 적용하기 위해 만들었는데 성능이 좋아서
+모든 운영체제에서 사용하기 위해 나옴
+
 > JVM 나온 이유 : JAVA를 다양한 운영체제 환경에서 사용하기 위해서
 (Interface 개념 : middleware)
 
